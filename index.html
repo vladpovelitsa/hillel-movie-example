@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <form
+      name="search-form"
+      class="container mx-auto px-4 py-2 flex justify-center">
+      <input
+        type="search"
+        name="query"
+        placeholder="type movie name"
+        required
+        class="p-2 bg-slate-200" />
+      <button class="bg-slate-200 p">find!</button>
+    </form>
+
+    <main class="grid grid-cols-3 gap-4"></main>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
